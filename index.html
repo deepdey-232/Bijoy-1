@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep Dey | Electrical Engineering Student</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:#fff;
+}
+
+header{
+  text-align:center;
+  padding:40px 20px;
+}
+
+header h1{
+  font-size:38px;
+  font-weight:700;
+}
+
+header p{
+  margin-top:10px;
+  font-size:18px;
+  opacity:0.9;
+}
+
+nav{
+  margin-top:20px;
+}
+
+nav a{
+  color:#fff;
+  margin:0 15px;
+  text-decoration:none;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#00f5d4;
+}
+
+section{
+  max-width:1000px;
+  margin:40px auto;
+  padding:30px;
+  background:rgba(255,255,255,0.08);
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+}
+
+h2{
+  margin-bottom:20px;
+  font-size:24px;
+  border-bottom:2px solid #00f5d4;
+  display:inline-block;
+  padding-bottom:5px;
+}
+
+.skills, .projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  margin-top:20px;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  padding:20px;
+  border-radius:12px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  background:rgba(0,245,212,0.2);
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  margin-top:40px;
+  font-size:14px;
+  opacity:0.8;
+}
+
+@media(max-width:600px){
+  header h1{font-size:28px}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Deep Dey</h1>
+  <p>BSc Electrical Engineering Student</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am passionate about Electrical Engineering, Power Systems, Renewable Energy and Programming.
+    I am continuously learning and building technical projects.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <div class="card">Circuit Analysis</div>
+    <div class="card">Power Systems</div>
+    <div class="card">MATLAB Basics</div>
+    <div class="card">C Programming</div>
+    <div class="card">Arduino</div>
+    <div class="card">HTML & CSS</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Smart Energy Meter</h3>
+      <p>Arduino based project for monitoring electricity usage.</p>
+    </div>
+    <div class="card">
+      <h3>Solar Power Study</h3>
+      <p>Simple research project on solar energy systems.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: deepemail.com</p>
+  <p>Phone: 01756579906</p>
+</section>
+
+<footer>
+  <p>© 2026 Deep Dey | Electrical Engineering Student</p>
+</footer>
+
+</body>
+</html>
